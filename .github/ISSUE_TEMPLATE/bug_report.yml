@@ -1,0 +1,70 @@
+name: Bug report
+description: Report a broken or incorrect tool behavior
+title: "[Bug]: "
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach sensitive or private files. Use a generated sample with no personal data.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool
+      description: Select the affected category.
+      options:
+        - Image
+        - PDF
+        - Video
+        - Audio
+        - Text
+        - Developer
+        - Everyday
+        - Website / navigation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool name or route
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the incorrect behavior and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Click ...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: Firefox 140 on Ubuntu 24.04
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Relevant error or console output
+      description: Remove personal information and large binary output.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues for this problem.
+          required: true
+        - label: I can reproduce this with a non-sensitive sample file.
+          required: true

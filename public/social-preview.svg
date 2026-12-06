@@ -1,0 +1,12 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F7F9F7"/>
+  <circle cx="1040" cy="80" r="260" fill="#EAF3EE"/>
+  <circle cx="90" cy="610" r="250" fill="#EAF3EE"/>
+  <rect x="80" y="72" width="72" height="72" rx="21" fill="#256C58"/>
+  <path d="M104 93L117 106L104 119" stroke="#F7F9F7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M122 121H136" stroke="#A7D7C5" stroke-width="6" stroke-linecap="round"/>
+  <text x="174" y="128" fill="#18251F" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="750" letter-spacing="-2">OmniTools</text>
+  <text x="80" y="315" fill="#18251F" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="750" letter-spacing="-3">Everything you need.</text>
+  <text x="80" y="402" fill="#256C58" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="750" letter-spacing="-3">One simple place.</text>
+  <text x="82" y="488" fill="#758078" font-family="Inter, Arial, sans-serif" font-size="30">Open source · Private by design · 88 practical tools</text>
+</svg>
